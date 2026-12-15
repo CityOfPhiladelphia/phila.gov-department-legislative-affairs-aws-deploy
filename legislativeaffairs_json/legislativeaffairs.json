@@ -1657,23 +1657,20 @@
     "resolution_number": "",
     "resolution_link": ""
    } ,
- {
+   {
     "bill_number": "260829",
     "bill_title": "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to the Philadelphia Home Rule Charter relating to the creation of the Office of Food and Nutrition Security and the Food and Nutrition Security Advisory Commission; and authorizing and directing the appropriate officers to publish notice and to make arrangements for the special election.",
     "bill_link": "https://phila.legistar.com/LegislationDetail.aspx?ID=8281763&GUID=23568A5D-7F23-41FA-94E7-2E06AE0E8EB6&Options=ID|Text|&Search=260829",
-    "bill_number": "260833",
-    "bill_title": "Amending Section 20-304 of The Philadelphia Code, entitled 'Compensation for Members of Boards, Commissions, Committees and Councils,' to provide for compensation for the members of the Food and Nutrition Security Advisory Commission; and amending Title 21 of The Philadelphia Code ('Miscellaneous') by adding a Chapter entitled 'Food and Nutrition Security,' to provide additional duties of the Office of Food and Nutrition Security, the composition and duties of the Food and Nutrition Security Advisory Commission, for reporting requirements about food and nutrition security, and an online portal, all under certain terms and conditions.",
-    "bill_link": "https://phila.legistar.com/LegislationDetail.aspx?ID=8281995&GUID=3D1A7035-B877-4BCA-B648-786E42897170&Options=ID|Text|&Search=260833",
     "prime_sponsor": "Gilmore Richardson for Council President Johnson, Ahmad for Council President Johnson",
-    "introduction_date": "10/08/2026",
+    "introduction_date": "10/8/2026",
     "committee": "Law and Government, Finance",
     "fiscal_note_download": "ola-fiscal-note-260829-260833-260845-20261215.pdf",
     "resolution_title": "Proposing an amendment to the Philadelphia Home Rule Charter providing for the creation of the Office of Food and Nutrition Security and the Food and Nutrition Security Advisory Commission; and providing for the submission of the proposed amendment to the electors of Philadelphia.",
     "resolution_number": "260845",
     "resolution_link": "https://phila.legistar.com/LegislationDetail.aspx?ID=8282290&GUID=2579357B-7623-42A6-82CB-706AAFFB12B8&Options=ID%7cText%7c&Search=260845",
-    "resolution_title_2": "",
-    "resolution_number_2": "",
-    "resolution_link_2": "",
+    "resolution_title_2": "Amending Section 20-304 of The Philadelphia Code, entitled 'Compensation for Members of Boards, Commissions, Committees and Councils,' to provide for compensation for the members of the Food and Nutrition Security Advisory Commission; and amending Title 21 of The Philadelphia Code ('Miscellaneous') by adding a Chapter entitled 'Food and Nutrition Security,' to provide additional duties of the Office of Food and Nutrition Security, the composition and duties of the Food and Nutrition Security Advisory Commission, for reporting requirements about food and nutrition security, and an online portal, all under certain terms and conditions.",
+    "resolution_number_2": "260833",
+    "resolution_link_2": "https://phila.legistar.com/LegislationDetail.aspx?ID=8281995&GUID=3D1A7035-B877-4BCA-B648-786E42897170&Options=ID|Text|&Search=260833",
     "resolution_title_3": "",
     "resolution_number_3": "",
     "resolution_link_3": "",
@@ -1681,5 +1678,4 @@
     "resolution_number_4": "",
     "resolution_link_4": ""
   }
-  
 ]
